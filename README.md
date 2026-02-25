@@ -50,7 +50,7 @@
 
 ## RAG Pipeline Diagram
 
-```mermaid
+
 flowchart TD
     A[User Query] --> B[Preprocessing]
     B --> C[Embedding Generation]
