@@ -1,0 +1,765 @@
+[
+
+
+
+
+
+[
+{
+"section": "Understanding History",
+"topic": "Importance of Dates",
+"key_points": [
+"History studies changes over time and comparisons between past and present",
+"Dates are not always precise; many processes happen gradually",
+"Historical questions often arise from curiosity about everyday life",
+"Memorising dates alone does not capture the essence of history"
+],
+"examples": [
+"Wondering when people began drinking tea or how travel happened before railways"
+],
+"tags": ["history", "time", "dates", "historical perspective"]
+},
+{
+"section": "Understanding History",
+"topic": "Role of Important Dates",
+"key_points": [
+"Specific dates are linked to events like coronations, wars, or ruler successions",
+"Old histories focused on rulers and battles, making debates on dates significant",
+"Modern histories focus on broader social, economic, and cultural changes"
+],
+"examples": [
+"Dates of British Governor-Generals’ rules in India"
+],
+"tags": ["dates", "historiography", "colonial history"]
+},
+{
+"section": "Understanding History",
+"topic": "Selecting Significant Dates",
+"key_points": [
+"Important dates depend on the focus of study",
+"A shift in focus creates a new set of important dates",
+"Traditional histories often ignored local populations and events"
+],
+"examples": [
+"Histories focused on British Governor-Generals rather than Indian lives"
+],
+"tags": ["historical focus", "dates", "perspective"]
+},
+{
+"section": "Periodisation of Indian History",
+"topic": "James Mill’s Division",
+"key_points": [
+"Divided Indian history into Hindu, Muslim, and British periods",
+"Characterized pre-British India as backward and British rule as progressive",
+"Reflected European ideas of civilization and historical change"
+],
+"examples": [
+"Belief that British introduction of European laws and manners was necessary for India"
+],
+"tags": ["periodisation", "colonialism", "James Mill"]
+},
+{
+"section": "Periodisation of Indian History",
+"topic": "Problems with Religious Categorisation",
+"key_points": [
+"Labeling periods as 'Hindu' or 'Muslim' ignores diversity of faiths",
+"Simplistic characterizations exclude ordinary people’s lives",
+"Modern historians avoid defining periods solely by rulers’ religions"
+],
+"examples": [],
+"tags": ["periodisation", "religion", "Indian history"]
+},
+{
+"section": "Periodisation of Indian History",
+"topic": "Ancient, Medieval, and Modern",
+"key_points": [
+"Indian history is often divided into ancient, medieval, and modern periods",
+"Western notions of modernity (science, liberty, democracy) do not fully apply to colonial India",
+"The colonial period better describes British rule in India"
+],
+"examples": [],
+"tags": ["periodisation", "colonialism", "historical classification"]
+},
+{
+"section": "Colonialism",
+"topic": "Definition of Colonialism",
+"key_points": [
+"Colonialism is the subjugation of one country by another",
+"Leads to political, economic, social, and cultural changes",
+"British rule involved control over rulers, economy, and society"
+],
+"examples": [
+"British establishing revenue systems and export-oriented agriculture in India"
+],
+"tags": ["colonialism", "British India", "economy", "society"]
+},
+{
+"section": "Sources of History",
+"topic": "Official Records",
+"key_points": [
+"British administration produced detailed written records of policies and decisions",
+"Records were preserved in archives and museums",
+"Early 19th century records were handwritten; later printed for wider distribution"
+],
+"examples": [
+"Memos, reports, and official letters of British departments"
+],
+"tags": ["sources", "archives", "administration", "British India"]
+},
+{
+"section": "Sources of History",
+"topic": "Surveys and Censuses",
+"key_points": [
+"Surveys mapped geography, soil, crops, flora, fauna, and local histories",
+"Censuses recorded population, castes, religions, and occupations",
+"Botanical, zoological, archaeological, anthropological, and forest surveys were conducted"
+],
+"examples": [],
+"tags": ["surveys", "census", "colonial records", "data collection"]
+},
+{
+"section": "Sources of History",
+"topic": "Non-Official Sources",
+"key_points": [
+"Diaries, pilgrim accounts, autobiographies, and newspapers provide alternative perspectives",
+"Literacy was limited, so experiences of tribals, peasants, and workers are harder to document",
+"Careful study can reveal lives of marginalized groups"
+],
+"examples": [
+"Popular booklets sold in bazaars expressing local views"
+],
+"tags": ["sources", "everyday life", "literacy", "historical perspective"]
+}
+]
+
+
+
+,
+
+
+
+
+
+
+
+[
+  {
+    "section": "Decline of Mughal Empire",
+    "topic": "Aurangzeb and Regional Powers",
+    "key_points": [
+      "Aurangzeb ruled most of India until 1707",
+      "Post-Aurangzeb, Mughal governors and zamindars gained independence",
+      "Delhi lost status as an effective center"
+    ],
+    "examples": ["Rise of regional kingdoms after 1707"],
+    "tags": ["Mughal Empire", "Aurangzeb", "regional kingdoms"]
+  },
+  {
+    "section": "East India Company Arrival",
+    "topic": "Trade Charter and Competition",
+    "key_points": [
+      "1600: Company granted exclusive trading rights by Queen Elizabeth I",
+      "Faced competition from Portuguese, Dutch, French",
+      "High demand for Indian cotton, silk, and spices led to conflict"
+    ],
+    "examples": ["Armed battles and fortified trading posts"],
+    "tags": ["East India Company", "trade", "competition"]
+  },
+  {
+    "section": "Company in Bengal",
+    "topic": "Factories and Forts",
+    "key_points": [
+      "First English factory established in 1651 on Hugli river",
+      "Secured villages like Kalikata (Kolkata) through bribes and farmans",
+      "Conflict with local rulers over taxes and fortifications escalated"
+    ],
+    "examples": ["Farman granted by Aurangzeb for duty-free trade"],
+    "tags": ["Bengal", "Kolkata", "farman"]
+  },
+  {
+    "section": "Major Battles",
+    "topic": "Battle of Plassey",
+    "key_points": [
+      "1757: Robert Clive defeated Sirajuddaulah",
+      "Mir Jafar betrayed Sirajuddaulah, enabling British victory",
+      "Marked first major territorial conquest by the Company"
+    ],
+    "examples": ["Manipulating local rulers to expand power"],
+    "tags": ["Plassey", "Robert Clive", "Mir Jafar", "British victory"]
+  },
+  {
+    "section": "Administrative Control",
+    "topic": "Diwani Rights and Nabobs",
+    "key_points": [
+      "1765: Company received Diwani rights over Bengal",
+      "Revenue used to fund trade, troops, and expansion",
+      "Officials became wealthy 'nabobs', mixing administration and personal gain"
+    ],
+    "examples": ["Robert Clive amassed £401,102 by 1767"],
+    "tags": ["Diwani", "nabobs", "administration"]
+  },
+  {
+    "section": "Territorial Expansion",
+    "topic": "Subsidiary Alliances and Wars",
+    "key_points": [
+      "Company appointed Residents in princely states",
+      "Fought wars with Mysore, Marathas, Sikh kingdoms",
+      "Doctrine of Lapse enabled annexation of states without male heirs"
+    ],
+    "examples": ["Annexation of Awadh in 1856"],
+    "tags": ["subsidiary alliance", "Doctrine of Lapse", "territorial expansion"]
+  },
+  {
+    "section": "Administration Reforms",
+    "topic": "Warren Hastings and Judiciary",
+    "key_points": [
+      "Introduced civil and criminal courts",
+      "Codified Hindu and Muslim laws",
+      "Collectorates managed revenue and law enforcement"
+    ],
+    "examples": ["Supreme Court established under Regulating Act of 1773"],
+    "tags": ["Warren Hastings", "administration", "laws"]
+  },
+  {
+    "section": "Military",
+    "topic": "Company Army and Sepoys",
+    "key_points": [
+      "Adopted European-style military training and discipline",
+      "Shift from cavalry-dominated to infantry-focused army",
+      "Professional sepoy army developed"
+    ],
+    "examples": ["Training in muskets and matchlocks"],
+    "tags": ["sepoy army", "military", "training"]
+  },
+  {
+    "section": "Conclusion",
+    "topic": "From Trade to Colonial Power",
+    "key_points": [
+      "East India Company transformed into colonial power",
+      "Steamships reduced travel time and facilitated administration",
+      "By 1857, controlled 63% of territory and 78% of population"
+    ],
+    "examples": ["Foundation for British colonial rule in India"],
+    "tags": ["colonial power", "Company rule", "1857"]
+  }
+] ,
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[
+{
+"section": "Colonial Administration",
+"topic": "The Company Becomes Diwan",
+"key_points": [
+"On 12 August 1765, the Mughal emperor appointed the East India Company as Diwan of Bengal.",
+"The Company became chief financial administrator, responsible for land revenue collection.",
+"Focus was on maximizing revenue to support trade and administrative expenses."
+],
+"examples": [
+"Painting by Clive showing the grant of Diwani as a grand event."
+],
+"tags": ["East India Company", "Diwani", "Bengal", "colonial administration"]
+},
+{
+"section": "Colonial Administration",
+"topic": "Controlling the Countryside",
+"key_points": [
+"Company needed to pacify local rulers while maintaining authority.",
+"Revenue extraction required careful handling of local elites to avoid unrest.",
+"Gradual colonisation involved reorganising land, crops, and peasant rights."
+],
+"examples": [],
+"tags": ["colonial administration", "local elites", "revenue collection"]
+},
+{
+"section": "Revenue and Agriculture",
+"topic": "Economic Crisis under Early Company Rule",
+"key_points": [
+"Company sought high revenue but avoided systematic assessment.",
+"Artisans and peasants were exploited, causing decline in production.",
+"Famine of 1770 killed around 10 million people in Bengal."
+],
+"examples": [
+"Weekly markets in Murshidabad affected by economic crisis."
+],
+"tags": ["Bengal", "famine", "economy", "revenue"]
+},
+{
+"section": "Revenue and Agriculture",
+"topic": "Permanent Settlement of 1793",
+"key_points": [
+"Recognised rajas and taluqdars as zamindars responsible for collecting rent.",
+"Revenue to Company fixed permanently to encourage land investment.",
+"Failed to motivate zamindars; many lost lands or avoided improvement."
+],
+"examples": [
+"Charles Cornwallis introduced the Permanent Settlement."
+],
+"tags": ["Permanent Settlement", "zamindars", "Bengal", "land revenue"]
+},
+{
+"section": "Revenue and Agriculture",
+"topic": "Problems for Peasants under Permanent Settlement",
+"key_points": [
+"High rents forced peasants into debt and evictions.",
+"Under-tenants were exploited by powerful ryots.",
+"System secured zamindars’ income but did not benefit peasants."
+],
+"examples": [
+"H.T. Colebrook described under-tenants trapped in debt and unable to improve their situation."
+],
+"tags": ["peasants", "debt", "land revenue", "Permanent Settlement"]
+},
+{
+"section": "Revenue and Agriculture",
+"topic": "Mahalwari and Ryotwari Systems",
+"key_points": [
+"Mahalwari (1822): Revenue fixed per village, periodically revised, collected by village headman.",
+"Ryotwari (south India): Revenue settled directly with cultivators, fields individually surveyed.",
+"Both systems intended to increase revenue, but over-assessment caused distress."
+],
+"examples": [
+"Holt Mackenzie introduced Mahalwari in North-Western Provinces.",
+"Thomas Munro developed Ryotwari in southern India."
+],
+"tags": ["Mahalwari", "Ryotwari", "revenue", "British India"]
+},
+{
+"section": "Colonial Agriculture",
+"topic": "Cash Crops for Europe",
+"key_points": [
+"British encouraged cultivation of opium, indigo, jute, tea, sugarcane, cotton, wheat, and rice for export.",
+"Expansion of cash crops aimed to meet European demand and maximise Company profits.",
+"Methods included direct plantation and coercive agreements with ryots."
+],
+"examples": [
+"Indigo cultivation in Bengal for European dye markets."
+],
+"tags": ["cash crops", "colonial economy", "Bengal", "export"]
+},
+{
+"section": "Indigo Cultivation",
+"topic": "History and Demand for Indigo",
+"key_points": [
+"Indigo produces rich blue dye; historically exported from India to Europe.",
+"European textile industry preferred indigo over local woad dye.",
+"By early 19th century, India supplied 95% of British indigo imports."
+],
+"examples": [
+"William Morris used Indian indigo in nineteenth-century England.",
+"Indigo cultivation existed in West Indies and Brazil but declined due to slave revolts."
+],
+"tags": ["indigo", "textile", "Bengal", "colonial trade"]
+},
+{
+"section": "Indigo Cultivation",
+"topic": "Nij and Ryoti Cultivation",
+"key_points": [
+"Nij: Planters cultivated land they owned or rented using hired labour.",
+"Ryoti: Ryots forced via contracts (satta) to cultivate indigo; planters provided loans and inputs.",
+"Ryoti system dominant; allowed expansion but exploited peasants and depleted soil."
+],
+"examples": [
+"25% of a ryot’s land was required for indigo under ryoti system."
+],
+"tags": ["indigo", "ryot", "planters", "colonial agriculture"]
+},
+{
+"section": "Indigo Cultivation",
+"topic": "Indigo Production Process",
+"key_points": [
+"Harvested indigo plants taken to factories near fields.",
+"Three types of vats: fermenting (steeper), beater (stirred with paddles), and settling (pressing and drying).",
+"Labour-intensive; workers remained in waist-deep water for hours during processing."
+],
+"examples": [
+"Indigo pulp pressed into blocks ready for sale."
+],
+"tags": ["indigo", "manufacturing", "factory", "Bengal"]
+},
+{
+"section": "Indigo Rebellion",
+"topic": "Causes of the Indigo Rebellion",
+"key_points": [
+"Peasants (ryots) resisted coercion and low prices under ryoti system.",
+"High loans and forced cultivation made indigo extremely oppressive.",
+"Support from local zamindars, village headmen, and perceived government sympathy empowered revolt."
+],
+"examples": [
+"March 1859 rebellion in Bengal; ryots attacked factories and lathiyals."
+],
+"tags": ["Indigo Rebellion", "peasants", "ryots", "Bengal"]
+},
+{
+"section": "Indigo Rebellion",
+"topic": "Government Response",
+"key_points": [
+"Lieutenant Governor Ashley Eden issued notices that ryots would not be forced to take indigo contracts.",
+"Indigo Commission investigated and condemned coercive practices of planters.",
+"Ryots could refuse future indigo cultivation while fulfilling existing contracts."
+],
+"examples": [
+"Hadji Mulla refused to sow indigo despite offers of higher payment."
+],
+"tags": ["Indigo Commission", "ryots", "colonial administration", "Bengal"]
+},
+{
+"section": "Global Indigo Context",
+"topic": "Indigo Production in the West Indies",
+"key_points": [
+"French colonies used slave labour for indigo production in Caribbean islands.",
+"Mechanical vats and labour-intensive processes were common.",
+"Slave revolts, such as St Domingue in 1791, led to collapse of indigo plantations."
+],
+"examples": [
+"Jean Baptiste Labat documented all stages of indigo production in French Caribbean plantations."
+],
+"tags": ["indigo", "West Indies", "slave labour", "colonial plantations"]
+},
+{
+"section": "Champaran Movement",
+"topic": "Legacy of Indigo Cultivation",
+"key_points": [
+"After the Bengal rebellion, planters shifted indigo production to Bihar.",
+"Synthetic dyes later reduced profitability, but production continued.",
+"Mahatma Gandhi visited Champaran in 1917 to address plight of indigo cultivators, starting the Champaran movement."
+],
+"examples": [
+"Peasants in Bihar sought Gandhi’s intervention against indigo planters."
+],
+"tags": ["Champaran", "indigo", "Gandhi", "peasants"]
+}
+]
+
+
+
+
+,
+
+
+
+
+
+[
+{
+"section": "Tribal Societies in India",
+"topic": "Introduction to Birsa Munda",
+"key_points": [
+"Birsa Munda appeared in 1895 in Chottanagpur, Jharkhand.",
+"He was believed to have miraculous powers and was seen as bhagwan (God).",
+"His mission was to free tribals from dikus (outsiders) and oppression.",
+"Followers included Mundas, Santhals, and Oraons."
+],
+"examples": ["Birsa declared he would save his people and multiply grain."],
+"tags": ["Birsa Munda", "tribals", "Chottanagpur"]
+},
+{
+"section": "Tribal Societies in India",
+"topic": "Problems Faced by Tribal People",
+"key_points": [
+"Loss of traditional ways of life and livelihoods under British rule.",
+"Religious and cultural practices were threatened.",
+"Dependence on outsiders like traders, moneylenders, missionaries, and landlords increased."
+],
+"examples": ["High-interest loans from moneylenders caused debt and poverty."],
+"tags": ["tribals", "British rule", "oppression"]
+},
+{
+"section": "Tribal Societies in India",
+"topic": "Modes of Livelihood",
+"key_points": [
+"Some tribals practised jhum (shifting) cultivation in forests.",
+"Others were hunters and gatherers, depending on forests for food and resources.",
+"Some were pastoralists, herding cattle, sheep, or goats.",
+"Many relied on trade, selling forest produce or working as laborers."
+],
+"examples": ["Khonds hunted collectively and shared meat; Van Gujjars herded cattle."],
+"tags": ["livelihood", "tribals", "forests", "pastoralism"]
+},
+{
+"section": "Tribal Societies in India",
+"topic": "Shifting Cultivation",
+"key_points": [
+"Jhum cultivation involved clearing land by burning vegetation and scattering seeds.",
+"Fields were left fallow for years after harvesting.",
+"It required free movement within forests to maintain soil fertility."
+],
+"examples": ["Baigas and other northeast tribals practised shifting cultivation."],
+"tags": ["jhum", "shifting cultivation", "forests"]
+},
+{
+"section": "Tribal Societies in India",
+"topic": "Settled Cultivation",
+"key_points": [
+"Some tribals began permanent cultivation using ploughs.",
+"Land was often owned collectively by clans, with some members gaining more power.",
+"British considered settled tribals as more civilized than shifting cultivators."
+],
+"examples": ["Mundas of Chottanagpur had clan-based land ownership."],
+"tags": ["settled cultivation", "tribals", "land ownership"]
+},
+{
+"section": "Tribal Societies in India",
+"topic": "Division of Labor and Calendar",
+"key_points": [
+"Work was divided by gender and regulated by seasons and forest cycles.",
+"Men hunted and cleared large trees; women gathered fruits and seeds.",
+"The yearly cycle balanced hunting, sowing, and harvesting activities."
+],
+"examples": ["Baigas followed a calendar from Chait to Pus for farming and hunting tasks."],
+"tags": ["division of labor", "calendar", "tribals"]
+},
+{
+"section": "Colonial Impact on Tribals",
+"topic": "Changes in Tribal Leadership",
+"key_points": [
+"Tribal chiefs lost administrative powers under British rule.",
+"They were allowed land titles but had to follow British laws and pay tribute.",
+"They could no longer enforce traditional governance or manage forests independently."
+],
+"examples": ["Munda sirdars lost authority to enforce local rules."],
+"tags": ["tribal chiefs", "British rule", "administration"]
+},
+{
+"section": "Colonial Impact on Tribals",
+"topic": "Impact on Shifting Cultivators",
+"key_points": [
+"British tried to settle mobile tribals to increase control and revenue.",
+"Land settlements were introduced, defining land rights and revenue obligations.",
+"Many jhum cultivators resisted and continued traditional cultivation."
+],
+"examples": ["Northeast India jhum cultivators maintained shifting practices."],
+"tags": ["jhum", "British land policies", "tribals"]
+},
+{
+"section": "Colonial Impact on Tribals",
+"topic": "Forest Laws and Labor Exploitation",
+"key_points": [
+"Forests were declared state property under British law.",
+"Tribal people were restricted from hunting, gathering, and shifting cultivation.",
+"Tribes were forced to provide labor for timber and railway projects.",
+"Forest villages were created to supply cheap labor."
+],
+"examples": ["Baigas were required to work for the Forest Department to keep land rights."],
+"tags": ["forest laws", "labor", "British rule"]
+},
+{
+"section": "Colonial Impact on Tribals",
+"topic": "Economic Exploitation by Traders and Moneylenders",
+"key_points": [
+"Tribal groups became dependent on traders and moneylenders for cash and goods.",
+"High-interest loans and low prices for forest produce caused poverty.",
+"Silk growers received minimal payment while middlemen profited."
+],
+"examples": ["Santhals in Hazaribagh sold silk cocoons cheaply to traders."],
+"tags": ["economy", "exploitation", "tribals"]
+},
+{
+"section": "Colonial Impact on Tribals",
+"topic": "Labor Migration and Mining Work",
+"key_points": [
+"Tribals were recruited for tea plantations in Assam and coal mines in Jharkhand.",
+"They received low wages and were often prevented from returning home.",
+"Work conditions were dangerous and deadly."
+],
+"examples": ["In the 1920s, over 2,000 miners died annually in coal mines."],
+"tags": ["labor migration", "mining", "tribals"]
+},
+{
+"section": "Birsa Munda Movement",
+"topic": "Early Life and Influences",
+"key_points": [
+"Birsa was born in the mid-1870s to a poor Munda family in Bohonda.",
+"He was influenced by missionary teachings, Vaishnav preachers, and tribal uprisings.",
+"He promoted tribal reform: against drinking, witchcraft, and dirtiness, but opposed missionaries and landlords."
+],
+"examples": ["Birsa attended local missionary school and later followed Vaishnav teachings."],
+"tags": ["Birsa Munda", "tribal reform", "influences"]
+},
+{
+"section": "Birsa Munda Movement",
+"topic": "Vision and Leadership",
+"key_points": [
+"Birsa advocated for a return to a golden age (satyug) of tribal prosperity.",
+"He encouraged cultivation, settling on land, and self-rule.",
+"Movement aimed to expel missionaries, moneylenders, landlords, and colonial authorities.",
+"Followers targeted symbols of colonial and outsider authority, like churches and police stations."
+],
+"examples": ["White flag was used as a symbol of Birsa Raj."],
+"tags": ["Birsa Raj", "tribal movement", "resistance"]
+},
+{
+"section": "Birsa Munda Movement",
+"topic": "Impact and Legacy",
+"key_points": [
+"Birsa died of cholera in 1900; movement faded after his death.",
+"Forced British to introduce laws protecting tribal land from outsiders.",
+"Demonstrated tribal capacity to protest against injustice through unique rituals and symbols."
+],
+"examples": ["Birsa movement influenced land rights legislation."],
+"tags": ["Birsa Munda", "legacy", "tribal rights"]
+}
+]
+
+
+
+
+
+
+
+
+
+
+
+
+
+,
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[
+{
+"section": "Policies and the People",
+"topic": "Erosion of Power of Kings and Nawabs",
+"key_points": [
+"Since the mid-18th century, nawabs and rajas gradually lost authority, armed forces, revenues, and territories.",
+"Many rulers attempted negotiations with the East India Company to protect interests, e.g., Rani Lakshmibai of Jhansi and Nana Saheb.",
+"Awadh was annexed in 1856 after being placed under a subsidiary alliance in 1801.",
+"The Mughal dynasty was marginalized; Bahadur Shah Zafar was made the last recognized emperor."
+],
+"examples": ["Bahadur Shah Zafar's name removed from coins; his family relocated from Red Fort."],
+"tags": ["British policies", "nawabs", "Mughal dynasty", "annexation"]
+},
+{
+"section": "Policies and the People",
+"topic": "Peasant and Sepoy Discontent",
+"key_points": [
+"Peasants resented high taxes and rigid revenue collection, losing lands to moneylenders.",
+"Sepoys were dissatisfied with pay, allowances, service conditions, and rules violating religious beliefs.",
+"Refusal to serve overseas initially led to punishments; 1856 law mandated overseas service for new recruits.",
+"Peasant anger influenced sepoy discontent."
+],
+"examples": ["Sepoys refused sea route to Burma in 1824; harsh punishments followed."],
+"tags": ["sepoys", "peasants", "revenue", "discontent"]
+},
+{
+"section": "Policies and the People",
+"topic": "Responses to Social Reforms",
+"key_points": [
+"British reforms included banning sati, promoting widow remarriage, and English education.",
+"Christian missionaries were allowed to own land; 1850 law eased conversion and inheritance for converts.",
+"Many Indians felt these reforms threatened traditional religion and social customs.",
+"Some Indians supported reform; others resisted cultural changes."
+],
+"examples": ["Christian converts could inherit ancestral property under new law."],
+"tags": ["social reform", "missionaries", "religion", "British policies"]
+},
+{
+"section": "Causes of the 1857 Rebellion",
+"topic": "Sepoy Mutiny and the Role of Oudh",
+"key_points": [
+"Seizure of Oudh created distrust among sepoys, exploited by agents of the Nawab of Oudh and King of Delhi.",
+"Sepoys were persuaded with lies and promises to restore the Mughal emperor.",
+"Introduction of cartridges greased with cow and pig fat inflamed religious sentiments.",
+"Mutiny began in Meerut and spread rapidly across northern India."
+],
+"examples": ["Mangal Pandey executed for attacking officers; 85 sepoys imprisoned, later freed by fellow soldiers."],
+"tags": ["1857 rebellion", "sepoys", "Oudh", "religion"]
+},
+{
+"section": "Course of the 1857 Rebellion",
+"topic": "From Meerut to Delhi",
+"key_points": [
+"Sepoys from Meerut marched to Delhi, killing British officers, seizing arms, and declaring Bahadur Shah Zafar as their leader.",
+"Bahadur Shah Zafar contacted chiefs to form a confederacy against the British.",
+"Rebellion spread as local leaders, zamindars, and peasants joined forces with the sepoys.",
+"Nana Saheb, Birjis Qadr, Rani Lakshmibai, Rani Avantibai Lodhi, and Tantia Tope became key leaders."
+],
+"examples": ["Rani Lakshmibai fought alongside Tantia Tope; Ahmadullah Shah raised a large force in Lucknow."],
+"tags": ["1857 rebellion", "Delhi", "local leaders", "popular uprising"]
+},
+{
+"section": "Course of the 1857 Rebellion",
+"topic": "British Response and Repression",
+"key_points": [
+"British reinforcements from England were sent; new laws enabled easier prosecution of rebels.",
+"Delhi recaptured in September 1857; Bahadur Shah Zafar imprisoned in Rangoon.",
+"Rebellion continued for two years; key leaders like Rani Lakshmibai and Rani Avantibai were killed, Tantia Tope executed in 1859.",
+"British offered leniency to loyal landholders and rebels who surrendered without killing Europeans."
+],
+"examples": ["Siege train of 7 miles with canons and ammunition used to retake Delhi."],
+"tags": ["British repression", "1857 rebellion", "Delhi", "leaders"]
+},
+{
+"section": "Aftermath of 1857",
+"topic": "Administrative and Military Reforms",
+"key_points": [
+"British Crown took over governance from the East India Company via 1858 Act; Viceroy appointed.",
+"Ruling chiefs assured non-annexation of territories; adoption rights recognized, but loyalty to British Queen required.",
+"Indian soldiers reduced; European soldiers increased; recruitment shifted to Gurkhas, Sikhs, Pathans.",
+"Muslim land and property confiscated; customary religious and social practices respected.",
+"Policies protected landlords and zamindars, securing their rights over land."
+],
+"examples": ["Governor-General given title Viceroy; Secretary of State for India appointed."],
+"tags": ["British administration", "army reforms", "land policy", "1857 aftermath"]
+},
+{
+"section": "Earlier Rebellions",
+"topic": "Khurda Uprising of 1817",
+"key_points": [
+"Khurda, in Odisha, faced British annexation due to loss of territories and temple control.",
+"Buxi Jagabandhu led dispossessed Paiks and Kandh tribe in revolt against revenue policies, oppressive police, and corrupt administration.",
+"Causes included revenue in sicca rupee, salt monopoly, rising food prices, auction of estates, and British insensitivity.",
+"Uprising began 29 March 1817; Khurda seized, Mukunda Dev II restored as figurehead king.",
+"Martial law imposed; rebellion mostly contained by May 1817 but continued under Jagabandhu until 1825.",
+"British later introduced reforms: reduced salt price, reformed police and justice systems, restored lands, and granted Jagannath Temple management to royal descendants."
+],
+"examples": ["‘No-rent campaign’ and seizure of Banpur police station by Paiks."],
+"tags": ["Khurda uprising", "Paiks", "Odisha", "British policies"]
+},
+{
+"section": "Global Context",
+"topic": "Taiping Rebellion in China",
+"key_points": [
+"Concurrent to the 1857 Indian revolt, Taiping Rebellion (1850-mid-1860s) occurred in southern China.",
+"Led by Hong Xiuquan, a Christian convert, aiming to establish Heavenly Kingdom of Great Peace.",
+"Reforms included no private property, gender and class equality, bans on opium, tobacco, alcohol, gambling, prostitution, slavery.",
+"British and French forces helped Qing emperor suppress the rebellion."
+],
+"examples": ["Thousands of poor labourers fought for the new Christian-based kingdom."],
+"tags": ["Taiping Rebellion", "China", "social reform", "Christianity"]
+}
+]
+
+
+
+
+
+
+
+
+
+
+]

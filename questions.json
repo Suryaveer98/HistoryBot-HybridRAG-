@@ -1,0 +1,842 @@
+[
+  {
+    "id": 1,
+    "category": "general",
+    "text": "Tell me about Importance of Dates."
+  },
+  {
+    "id": 2,
+    "category": "general",
+    "text": "What happened during the Importance of Dates?"
+  },
+  {
+    "id": 3,
+    "category": "general",
+    "text": "How is history related to Importance of Dates?"
+  },
+  {
+    "id": 4,
+    "category": "general",
+    "text": "Tell me about Role of Important Dates."
+  },
+  {
+    "id": 5,
+    "category": "general",
+    "text": "What happened during the Role of Important Dates?"
+  },
+  {
+    "id": 6,
+    "category": "general",
+    "text": "How is dates related to Role of Important Dates?"
+  },
+  {
+    "id": 7,
+    "category": "general",
+    "text": "Tell me about Selecting Significant Dates."
+  },
+  {
+    "id": 8,
+    "category": "general",
+    "text": "What happened during the Selecting Significant Dates?"
+  },
+  {
+    "id": 9,
+    "category": "general",
+    "text": "How is historical focus related to Selecting Significant Dates?"
+  },
+  {
+    "id": 10,
+    "category": "general",
+    "text": "Tell me about James Mill\u2019s Division."
+  },
+  {
+    "id": 11,
+    "category": "general",
+    "text": "What happened during the James Mill\u2019s Division?"
+  },
+  {
+    "id": 12,
+    "category": "general",
+    "text": "How is periodisation related to James Mill\u2019s Division?"
+  },
+  {
+    "id": 13,
+    "category": "general",
+    "text": "Tell me about Problems with Religious Categorisation."
+  },
+  {
+    "id": 14,
+    "category": "general",
+    "text": "What happened during the Problems with Religious Categorisation?"
+  },
+  {
+    "id": 15,
+    "category": "general",
+    "text": "How is periodisation related to Problems with Religious Categorisation?"
+  },
+  {
+    "id": 16,
+    "category": "general",
+    "text": "Tell me about Ancient, Medieval, and Modern."
+  },
+  {
+    "id": 17,
+    "category": "general",
+    "text": "What happened during the Ancient, Medieval, and Modern?"
+  },
+  {
+    "id": 18,
+    "category": "general",
+    "text": "How is periodisation related to Ancient, Medieval, and Modern?"
+  },
+  {
+    "id": 19,
+    "category": "british",
+    "text": "Tell me about Definition of Colonialism."
+  },
+  {
+    "id": 20,
+    "category": "british",
+    "text": "What happened during the Definition of Colonialism?"
+  },
+  {
+    "id": 21,
+    "category": "british",
+    "text": "How is colonialism related to Definition of Colonialism?"
+  },
+  {
+    "id": 22,
+    "category": "general",
+    "text": "Tell me about Official Records."
+  },
+  {
+    "id": 23,
+    "category": "general",
+    "text": "What happened during the Official Records?"
+  },
+  {
+    "id": 24,
+    "category": "general",
+    "text": "How is sources related to Official Records?"
+  },
+  {
+    "id": 25,
+    "category": "general",
+    "text": "Tell me about Surveys and Censuses."
+  },
+  {
+    "id": 26,
+    "category": "general",
+    "text": "What happened during the Surveys and Censuses?"
+  },
+  {
+    "id": 27,
+    "category": "general",
+    "text": "How is surveys related to Surveys and Censuses?"
+  },
+  {
+    "id": 28,
+    "category": "general",
+    "text": "Tell me about Non-Official Sources."
+  },
+  {
+    "id": 29,
+    "category": "general",
+    "text": "What happened during the Non-Official Sources?"
+  },
+  {
+    "id": 30,
+    "category": "general",
+    "text": "How is sources related to Non-Official Sources?"
+  },
+  {
+    "id": 31,
+    "category": "mughals",
+    "text": "Tell me about Aurangzeb and Regional Powers."
+  },
+  {
+    "id": 32,
+    "category": "mughals",
+    "text": "What happened during the Aurangzeb and Regional Powers?"
+  },
+  {
+    "id": 33,
+    "category": "mughals",
+    "text": "How is Mughal Empire related to Aurangzeb and Regional Powers?"
+  },
+  {
+    "id": 34,
+    "category": "general",
+    "text": "Tell me about Trade Charter and Competition."
+  },
+  {
+    "id": 35,
+    "category": "general",
+    "text": "What happened during the Trade Charter and Competition?"
+  },
+  {
+    "id": 36,
+    "category": "general",
+    "text": "How is East India Company related to Trade Charter and Competition?"
+  },
+  {
+    "id": 37,
+    "category": "general",
+    "text": "Tell me about Factories and Forts."
+  },
+  {
+    "id": 38,
+    "category": "general",
+    "text": "What happened during the Factories and Forts?"
+  },
+  {
+    "id": 39,
+    "category": "general",
+    "text": "How is Bengal related to Factories and Forts?"
+  },
+  {
+    "id": 40,
+    "category": "general",
+    "text": "Tell me about Battle of Plassey."
+  },
+  {
+    "id": 41,
+    "category": "general",
+    "text": "What happened during the Battle of Plassey?"
+  },
+  {
+    "id": 42,
+    "category": "general",
+    "text": "How is Plassey related to Battle of Plassey?"
+  },
+  {
+    "id": 43,
+    "category": "general",
+    "text": "Tell me about Diwani Rights and Nabobs."
+  },
+  {
+    "id": 44,
+    "category": "general",
+    "text": "What happened during the Diwani Rights and Nabobs?"
+  },
+  {
+    "id": 45,
+    "category": "general",
+    "text": "How is Diwani related to Diwani Rights and Nabobs?"
+  },
+  {
+    "id": 46,
+    "category": "general",
+    "text": "Tell me about Subsidiary Alliances and Wars."
+  },
+  {
+    "id": 47,
+    "category": "general",
+    "text": "What happened during the Subsidiary Alliances and Wars?"
+  },
+  {
+    "id": 48,
+    "category": "general",
+    "text": "How is subsidiary alliance related to Subsidiary Alliances and Wars?"
+  },
+  {
+    "id": 49,
+    "category": "general",
+    "text": "Tell me about Warren Hastings and Judiciary."
+  },
+  {
+    "id": 50,
+    "category": "general",
+    "text": "What happened during the Warren Hastings and Judiciary?"
+  },
+  {
+    "id": 51,
+    "category": "general",
+    "text": "How is Warren Hastings related to Warren Hastings and Judiciary?"
+  },
+  {
+    "id": 52,
+    "category": "general",
+    "text": "Tell me about Company Army and Sepoys."
+  },
+  {
+    "id": 53,
+    "category": "general",
+    "text": "What happened during the Company Army and Sepoys?"
+  },
+  {
+    "id": 54,
+    "category": "general",
+    "text": "How is sepoy army related to Company Army and Sepoys?"
+  },
+  {
+    "id": 55,
+    "category": "general",
+    "text": "Tell me about From Trade to Colonial Power."
+  },
+  {
+    "id": 56,
+    "category": "general",
+    "text": "What happened during the From Trade to Colonial Power?"
+  },
+  {
+    "id": 57,
+    "category": "general",
+    "text": "How is colonial power related to From Trade to Colonial Power?"
+  },
+  {
+    "id": 58,
+    "category": "british",
+    "text": "Tell me about The Company Becomes Diwan."
+  },
+  {
+    "id": 59,
+    "category": "british",
+    "text": "What happened during the The Company Becomes Diwan?"
+  },
+  {
+    "id": 60,
+    "category": "british",
+    "text": "How is East India Company related to The Company Becomes Diwan?"
+  },
+  {
+    "id": 61,
+    "category": "british",
+    "text": "Tell me about Controlling the Countryside."
+  },
+  {
+    "id": 62,
+    "category": "british",
+    "text": "What happened during the Controlling the Countryside?"
+  },
+  {
+    "id": 63,
+    "category": "british",
+    "text": "How is colonial administration related to Controlling the Countryside?"
+  },
+  {
+    "id": 64,
+    "category": "general",
+    "text": "Tell me about Economic Crisis under Early Company Rule."
+  },
+  {
+    "id": 65,
+    "category": "general",
+    "text": "What happened during the Economic Crisis under Early Company Rule?"
+  },
+  {
+    "id": 66,
+    "category": "general",
+    "text": "How is Bengal related to Economic Crisis under Early Company Rule?"
+  },
+  {
+    "id": 67,
+    "category": "general",
+    "text": "Tell me about Permanent Settlement of 1793."
+  },
+  {
+    "id": 68,
+    "category": "general",
+    "text": "What happened during the Permanent Settlement of 1793?"
+  },
+  {
+    "id": 69,
+    "category": "general",
+    "text": "How is Permanent Settlement related to Permanent Settlement of 1793?"
+  },
+  {
+    "id": 70,
+    "category": "general",
+    "text": "Tell me about Problems for Peasants under Permanent Settlement."
+  },
+  {
+    "id": 71,
+    "category": "general",
+    "text": "What happened during the Problems for Peasants under Permanent Settlement?"
+  },
+  {
+    "id": 72,
+    "category": "general",
+    "text": "How is peasants related to Problems for Peasants under Permanent Settlement?"
+  },
+  {
+    "id": 73,
+    "category": "general",
+    "text": "Tell me about Mahalwari and Ryotwari Systems."
+  },
+  {
+    "id": 74,
+    "category": "general",
+    "text": "What happened during the Mahalwari and Ryotwari Systems?"
+  },
+  {
+    "id": 75,
+    "category": "general",
+    "text": "How is Mahalwari related to Mahalwari and Ryotwari Systems?"
+  },
+  {
+    "id": 76,
+    "category": "british",
+    "text": "Tell me about Cash Crops for Europe."
+  },
+  {
+    "id": 77,
+    "category": "british",
+    "text": "What happened during the Cash Crops for Europe?"
+  },
+  {
+    "id": 78,
+    "category": "british",
+    "text": "How is cash crops related to Cash Crops for Europe?"
+  },
+  {
+    "id": 79,
+    "category": "indigo",
+    "text": "Tell me about History and Demand for Indigo."
+  },
+  {
+    "id": 80,
+    "category": "indigo",
+    "text": "What happened during the History and Demand for Indigo?"
+  },
+  {
+    "id": 81,
+    "category": "indigo",
+    "text": "How is indigo related to History and Demand for Indigo?"
+  },
+  {
+    "id": 82,
+    "category": "indigo",
+    "text": "Tell me about Nij and Ryoti Cultivation."
+  },
+  {
+    "id": 83,
+    "category": "indigo",
+    "text": "What happened during the Nij and Ryoti Cultivation?"
+  },
+  {
+    "id": 84,
+    "category": "indigo",
+    "text": "How is indigo related to Nij and Ryoti Cultivation?"
+  },
+  {
+    "id": 85,
+    "category": "indigo",
+    "text": "Tell me about Indigo Production Process."
+  },
+  {
+    "id": 86,
+    "category": "indigo",
+    "text": "What happened during the Indigo Production Process?"
+  },
+  {
+    "id": 87,
+    "category": "indigo",
+    "text": "How is indigo related to Indigo Production Process?"
+  },
+  {
+    "id": 88,
+    "category": "indigo",
+    "text": "Tell me about Causes of the Indigo Rebellion."
+  },
+  {
+    "id": 89,
+    "category": "indigo",
+    "text": "What happened during the Causes of the Indigo Rebellion?"
+  },
+  {
+    "id": 90,
+    "category": "indigo",
+    "text": "How is Indigo Rebellion related to Causes of the Indigo Rebellion?"
+  },
+  {
+    "id": 91,
+    "category": "indigo",
+    "text": "Tell me about Government Response."
+  },
+  {
+    "id": 92,
+    "category": "indigo",
+    "text": "What happened during the Government Response?"
+  },
+  {
+    "id": 93,
+    "category": "indigo",
+    "text": "How is Indigo Commission related to Government Response?"
+  },
+  {
+    "id": 94,
+    "category": "indigo",
+    "text": "Tell me about Indigo Production in the West Indies."
+  },
+  {
+    "id": 95,
+    "category": "indigo",
+    "text": "What happened during the Indigo Production in the West Indies?"
+  },
+  {
+    "id": 96,
+    "category": "indigo",
+    "text": "How is indigo related to Indigo Production in the West Indies?"
+  },
+  {
+    "id": 97,
+    "category": "general",
+    "text": "Tell me about Legacy of Indigo Cultivation."
+  },
+  {
+    "id": 98,
+    "category": "general",
+    "text": "What happened during the Legacy of Indigo Cultivation?"
+  },
+  {
+    "id": 99,
+    "category": "general",
+    "text": "How is Champaran related to Legacy of Indigo Cultivation?"
+  },
+  {
+    "id": 100,
+    "category": "tribals",
+    "text": "Tell me about Introduction to Birsa Munda."
+  },
+  {
+    "id": 101,
+    "category": "tribals",
+    "text": "What happened during the Introduction to Birsa Munda?"
+  },
+  {
+    "id": 102,
+    "category": "tribals",
+    "text": "How is Birsa Munda related to Introduction to Birsa Munda?"
+  },
+  {
+    "id": 103,
+    "category": "tribals",
+    "text": "Tell me about Problems Faced by Tribal People."
+  },
+  {
+    "id": 104,
+    "category": "tribals",
+    "text": "What happened during the Problems Faced by Tribal People?"
+  },
+  {
+    "id": 105,
+    "category": "tribals",
+    "text": "How is tribals related to Problems Faced by Tribal People?"
+  },
+  {
+    "id": 106,
+    "category": "tribals",
+    "text": "Tell me about Modes of Livelihood."
+  },
+  {
+    "id": 107,
+    "category": "tribals",
+    "text": "What happened during the Modes of Livelihood?"
+  },
+  {
+    "id": 108,
+    "category": "tribals",
+    "text": "How is livelihood related to Modes of Livelihood?"
+  },
+  {
+    "id": 109,
+    "category": "tribals",
+    "text": "Tell me about Shifting Cultivation."
+  },
+  {
+    "id": 110,
+    "category": "tribals",
+    "text": "What happened during the Shifting Cultivation?"
+  },
+  {
+    "id": 111,
+    "category": "tribals",
+    "text": "How is jhum related to Shifting Cultivation?"
+  },
+  {
+    "id": 112,
+    "category": "tribals",
+    "text": "Tell me about Settled Cultivation."
+  },
+  {
+    "id": 113,
+    "category": "tribals",
+    "text": "What happened during the Settled Cultivation?"
+  },
+  {
+    "id": 114,
+    "category": "tribals",
+    "text": "How is settled cultivation related to Settled Cultivation?"
+  },
+  {
+    "id": 115,
+    "category": "tribals",
+    "text": "Tell me about Division of Labor and Calendar."
+  },
+  {
+    "id": 116,
+    "category": "tribals",
+    "text": "What happened during the Division of Labor and Calendar?"
+  },
+  {
+    "id": 117,
+    "category": "tribals",
+    "text": "How is division of labor related to Division of Labor and Calendar?"
+  },
+  {
+    "id": 118,
+    "category": "tribals",
+    "text": "Tell me about Changes in Tribal Leadership."
+  },
+  {
+    "id": 119,
+    "category": "tribals",
+    "text": "What happened during the Changes in Tribal Leadership?"
+  },
+  {
+    "id": 120,
+    "category": "tribals",
+    "text": "How is tribal chiefs related to Changes in Tribal Leadership?"
+  },
+  {
+    "id": 121,
+    "category": "tribals",
+    "text": "Tell me about Impact on Shifting Cultivators."
+  },
+  {
+    "id": 122,
+    "category": "tribals",
+    "text": "What happened during the Impact on Shifting Cultivators?"
+  },
+  {
+    "id": 123,
+    "category": "tribals",
+    "text": "How is jhum related to Impact on Shifting Cultivators?"
+  },
+  {
+    "id": 124,
+    "category": "tribals",
+    "text": "Tell me about Forest Laws and Labor Exploitation."
+  },
+  {
+    "id": 125,
+    "category": "tribals",
+    "text": "What happened during the Forest Laws and Labor Exploitation?"
+  },
+  {
+    "id": 126,
+    "category": "tribals",
+    "text": "How is forest laws related to Forest Laws and Labor Exploitation?"
+  },
+  {
+    "id": 127,
+    "category": "tribals",
+    "text": "Tell me about Economic Exploitation by Traders and Moneylenders."
+  },
+  {
+    "id": 128,
+    "category": "tribals",
+    "text": "What happened during the Economic Exploitation by Traders and Moneylenders?"
+  },
+  {
+    "id": 129,
+    "category": "tribals",
+    "text": "How is economy related to Economic Exploitation by Traders and Moneylenders?"
+  },
+  {
+    "id": 130,
+    "category": "tribals",
+    "text": "Tell me about Labor Migration and Mining Work."
+  },
+  {
+    "id": 131,
+    "category": "tribals",
+    "text": "What happened during the Labor Migration and Mining Work?"
+  },
+  {
+    "id": 132,
+    "category": "tribals",
+    "text": "How is labor migration related to Labor Migration and Mining Work?"
+  },
+  {
+    "id": 133,
+    "category": "tribals",
+    "text": "Tell me about Early Life and Influences."
+  },
+  {
+    "id": 134,
+    "category": "tribals",
+    "text": "What happened during the Early Life and Influences?"
+  },
+  {
+    "id": 135,
+    "category": "tribals",
+    "text": "How is Birsa Munda related to Early Life and Influences?"
+  },
+  {
+    "id": 136,
+    "category": "tribals",
+    "text": "Tell me about Vision and Leadership."
+  },
+  {
+    "id": 137,
+    "category": "tribals",
+    "text": "What happened during the Vision and Leadership?"
+  },
+  {
+    "id": 138,
+    "category": "tribals",
+    "text": "How is Birsa Raj related to Vision and Leadership?"
+  },
+  {
+    "id": 139,
+    "category": "tribals",
+    "text": "Tell me about Impact and Legacy."
+  },
+  {
+    "id": 140,
+    "category": "tribals",
+    "text": "What happened during the Impact and Legacy?"
+  },
+  {
+    "id": 141,
+    "category": "tribals",
+    "text": "How is Birsa Munda related to Impact and Legacy?"
+  },
+  {
+    "id": 142,
+    "category": "general",
+    "text": "Tell me about Erosion of Power of Kings and Nawabs."
+  },
+  {
+    "id": 143,
+    "category": "general",
+    "text": "What happened during the Erosion of Power of Kings and Nawabs?"
+  },
+  {
+    "id": 144,
+    "category": "general",
+    "text": "How is British policies related to Erosion of Power of Kings and Nawabs?"
+  },
+  {
+    "id": 145,
+    "category": "general",
+    "text": "Tell me about Peasant and Sepoy Discontent."
+  },
+  {
+    "id": 146,
+    "category": "general",
+    "text": "What happened during the Peasant and Sepoy Discontent?"
+  },
+  {
+    "id": 147,
+    "category": "general",
+    "text": "How is sepoys related to Peasant and Sepoy Discontent?"
+  },
+  {
+    "id": 148,
+    "category": "general",
+    "text": "Tell me about Responses to Social Reforms."
+  },
+  {
+    "id": 149,
+    "category": "general",
+    "text": "What happened during the Responses to Social Reforms?"
+  },
+  {
+    "id": 150,
+    "category": "general",
+    "text": "How is social reform related to Responses to Social Reforms?"
+  },
+  {
+    "id": 151,
+    "category": "1857_rebellion",
+    "text": "Tell me about Sepoy Mutiny and the Role of Oudh."
+  },
+  {
+    "id": 152,
+    "category": "1857_rebellion",
+    "text": "What happened during the Sepoy Mutiny and the Role of Oudh?"
+  },
+  {
+    "id": 153,
+    "category": "1857_rebellion",
+    "text": "How is 1857 rebellion related to Sepoy Mutiny and the Role of Oudh?"
+  },
+  {
+    "id": 154,
+    "category": "1857_rebellion",
+    "text": "Tell me about From Meerut to Delhi."
+  },
+  {
+    "id": 155,
+    "category": "1857_rebellion",
+    "text": "What happened during the From Meerut to Delhi?"
+  },
+  {
+    "id": 156,
+    "category": "1857_rebellion",
+    "text": "How is 1857 rebellion related to From Meerut to Delhi?"
+  },
+  {
+    "id": 157,
+    "category": "1857_rebellion",
+    "text": "Tell me about British Response and Repression."
+  },
+  {
+    "id": 158,
+    "category": "1857_rebellion",
+    "text": "What happened during the British Response and Repression?"
+  },
+  {
+    "id": 159,
+    "category": "1857_rebellion",
+    "text": "How is British repression related to British Response and Repression?"
+  },
+  {
+    "id": 160,
+    "category": "1857_rebellion",
+    "text": "Tell me about Administrative and Military Reforms."
+  },
+  {
+    "id": 161,
+    "category": "1857_rebellion",
+    "text": "What happened during the Administrative and Military Reforms?"
+  },
+  {
+    "id": 162,
+    "category": "1857_rebellion",
+    "text": "How is British administration related to Administrative and Military Reforms?"
+  },
+  {
+    "id": 163,
+    "category": "1857_rebellion",
+    "text": "Tell me about Khurda Uprising of 1817."
+  },
+  {
+    "id": 164,
+    "category": "1857_rebellion",
+    "text": "What happened during the Khurda Uprising of 1817?"
+  },
+  {
+    "id": 165,
+    "category": "1857_rebellion",
+    "text": "How is Khurda uprising related to Khurda Uprising of 1817?"
+  },
+  {
+    "id": 166,
+    "category": "general",
+    "text": "Tell me about Taiping Rebellion in China."
+  },
+  {
+    "id": 167,
+    "category": "general",
+    "text": "What happened during the Taiping Rebellion in China?"
+  },
+  {
+    "id": 168,
+    "category": "general",
+    "text": "How is Taiping Rebellion related to Taiping Rebellion in China?"
+  }
+]

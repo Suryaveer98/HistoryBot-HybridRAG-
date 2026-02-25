@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>History Avatar Guide</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f0f2f5; display: flex; justify-content: center; height: 100vh; margin: 0; }
+        .chat-container { width: 400px; background: white; box-shadow: 0 4px 10px rgba(0,0,0,0.1); display: flex; flex-direction: column; height: 90vh; margin-top: 20px; border-radius: 10px; overflow: hidden; }
+        .header { background-color: #075e54; color: white; padding: 15px; text-align: center; font-size: 18px; font-weight: bold; }
+        .chat-box { flex: 1; padding: 15px; overflow-y: auto; display: flex; flex-direction: column; gap: 10px; }
+        .message { max-width: 80%; padding: 10px; border-radius: 10px; font-size: 14px; line-height: 1.4; }
+        .bot { background-color: #e1ffc7; align-self: flex-start; border-bottom-left-radius: 0; }
+        .user { background-color: #dcf8c6; align-self: flex-end; border-bottom-right-radius: 0; background: #005c4b; color: white; }
+        .input-area { padding: 10px; border-top: 1px solid #ddd; display: flex; gap: 10px; background: #fff; }
+        input { flex: 1; padding: 10px; border: 1px solid #ddd; border-radius: 20px; outline: none; }
+        button { padding: 10px 20px; background-color: #075e54; color: white; border: none; border-radius: 20px; cursor: pointer; }
+        button:hover { background-color: #054c3d; }
+        .suggestions { padding: 10px; display: flex; flex-wrap: wrap; gap: 5px; justify-content: center; background: #f9f9f9; }
+        .chip { background: #eee; padding: 5px 10px; border-radius: 15px; font-size: 12px; cursor: pointer; border: 1px solid #ccc; }
+        .chip:hover { background: #ddd; }
+    </style>
+</head>
+<body>
+
+<div class="chat-container">
+    <div class="header">📜 History Guide Avatar</div>
+    <div class="chat-box" id="chat-box">
+        </div>
+    <div class="suggestions" id="suggestions-box"></div>
+    <div class="input-area">
+        <input type="text" id="user-input" placeholder="Ask a history question..." onkeypress="handleEnter(event)">
+        <button onclick="sendMessage()">Send</button>
+    </div>
+</div>
+
+<script>
+    const chatBox = document.getElementById("chat-box");
+    const suggestionBox = document.getElementById("suggestions-box");
+
+    // 1. Start Conversation on Load
+    window.onload = async function() {
+        addMessage("bot", "Connecting to History Database...");
+        const response = await fetch("http://127.0.0.1:8000/chat", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ session_stage: "intro", message: "" })
+        });
+        const data = await response.json();
+        chatBox.innerHTML = ""; // Clear loading message
+        addMessage("bot", data.avatar_response);
+        showSuggestions(data.suggested_questions);
+    };
+
+    // 2. Send Message Function
+    async function sendMessage(text=null) {
+        const inputField = document.getElementById("user-input");
+        const message = text || inputField.value.trim();
+        if (!message) return;
+
+        addMessage("user", message);
+        inputField.value = "";
+        suggestionBox.innerHTML = ""; // Clear old suggestions
+
+        // Show typing indicator
+        const loadingId = addMessage("bot", "typing...");
+
+        try {
+            const response = await fetch("http://127.0.0.1:8000/chat", {
+                method: "POST",
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify({ session_stage: "chat", message: message })
+            });
+            const data = await response.json();
+
+            // Remove typing indicator and show real answer
+            document.getElementById(loadingId).remove();
+            addMessage("bot", data.avatar_response);
+            showSuggestions(data.suggested_questions);
+
+        } catch (error) {
+            document.getElementById(loadingId).innerText = "❌ Error connecting to server.";
+        }
+    }
+
+    function addMessage(sender, text) {
+        const div = document.createElement("div");
+        div.className = `message ${sender}`;
+        div.innerText = text;
+        const id = Math.random().toString(36).substr(2, 9);
+        div.id = id;
+        chatBox.appendChild(div);
+        chatBox.scrollTop = chatBox.scrollHeight;
+        return id;
+    }
+
+    function showSuggestions(questions) {
+        suggestionBox.innerHTML = "";
+        questions.forEach(q => {
+            const btn = document.createElement("button");
+            btn.className = "chip";
+            btn.innerText = q;
+            btn.onclick = () => sendMessage(q);
+            suggestionBox.appendChild(btn);
+        });
+    }
+
+    function handleEnter(e) {
+        if (e.key === "Enter") sendMessage();
+    }
+</script>
+
+</body>
+</html>
