@@ -60,7 +60,6 @@ flowchart TD
     F --> G[LLM Inference (ChatGroq)]
     G --> H[Response Post-Processing]
     H --> I[Frontend Display / Suggested Questions]
-```
 
 ---
 
